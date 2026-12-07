@@ -1,0 +1,9 @@
+name: probe-inherit
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    uses: ./.github/workflows/probe-callee.yml
+    secrets: inherit
